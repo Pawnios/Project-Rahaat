@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+streamlit
+folium
+geopandas
+requests
+kagglehub
+joblib
+python-dateutil
