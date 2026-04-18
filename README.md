@@ -1,4 +1,4 @@
-# Delhi Air Pollution: Data Science for Good
+# Delhi Air Pollution 
 
 A complete project to identify Delhi areas most affected by air pollution, predict near-term risk, and present actionable insights for social impact.
 
